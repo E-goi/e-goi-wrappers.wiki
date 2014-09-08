@@ -1,0 +1,30 @@
+= Usage and Configuration =
+
+The PHP Wrapper package (see Downloads) containts all the necessary files for the implementation. You only need to include the <tt>Egoi/Factory.php</tt> file to have access to the functionality.
+
+The following code snippet retrieves the *User Data* for the supplied *Api Key*:
+
+```php
+<?php
+   
+    require_once 'Egoi/Factory.php';
+
+    $apikey = "<api key>";
+
+    $arguments = array(
+        "apikey" => $apikey
+    );
+
+    $api = EgoiApiFactory::getApi(Protocol::XmlRpc);
+    $result = $api->getUserData($arguments);
+    print_r($result);
+
+?>
+```
+
+All the available methods in the '''E-Goi API''' are available in the <tt>EgoiApi</tt> class (obtained with the <tt>EgoiApiFactory::getApi()</tt> method).
+
+They all receive and return <tt>struct</tt> arguments to reflect the data needed by the API.
+
+----
+For details on the available API Commands, please refer to the [[e-goi developers api page|http://www.e-goi.com/en/recursos/api/]]
