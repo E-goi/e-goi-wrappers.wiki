@@ -1,2 +1,2 @@
-* [PHP Configuration and Usage](PHP_Configuration_and_Usage)
-* [Java Configuration and Usage](Java_Configuration_and_Usage)
+* [[PHP_Configuration_and_Usage|PHP Configuration and Usage]]
+* [[Java_Configuration_and_Usage|Java Configuration and Usage]]
