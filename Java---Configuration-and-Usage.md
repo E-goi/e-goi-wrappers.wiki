@@ -1,4 +1,5 @@
-= Tpes and Global Usage =
+Types and Global Usage
+======================
 To obtain an instance of the API you use the <tt>EgoiApiFactory.getApi()</tt> method, which receives a single argument of type <tt>EgoiApiFactory.EgoiProtocol</tt>, specifying the protocol to be used for the request.
 
 The supported protocols at the time being are:
