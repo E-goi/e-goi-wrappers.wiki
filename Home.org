@@ -1,22 +1,24 @@
-= Wrappers for the E-Goi API (http://www.e-goi.pt/) =
+* Wrappers for the E-Goi API (http://www.e-goi.pt/)
 
-This projects contains the most common programming languages bindings for [http://www.e-goi.com/en/recursos/api/ E-Goi Online API].
+This projects contains the most common programming languages bindings for the [[http://www.e-goi.com/en/recursos/api/][E-Goi Online API]].
 
-*Note*: Reference implementation for all languages is *XmlRpc*.
+#+BEGIN_QUOTE
+*NOTE*: Reference implementation for all languages is *XmlRpc*
+#+END_QUOTE
 
-= Implementations =
+** Implementations
 
 The currently implemented languages are:
 
-|| *Language* || *Protocols Implemented* ||
-|| [#PHP_Wrappers PHP] || XML-RPC, Rest, Soap ||
-|| [#Java_Wrappers Java] || XML-RPC, Rest, Soap ||
-|| [#ASP_Wrappers ASP] || XML-RPC ||
-|| [https://code.google.com/p/e-goi-wrappers/#C#_Wrappers C#] || XML-RPC, Rest ||
-|| [#C++_Wrappers C++] || XML-RPC ||
-|| [#Perl_Wrappers Perl] || XML-RPC, Soap ||
-|| [#Python_Wrappers Python] || XML-RPC, Rest ||
 
+| *Language*                                                 | *Protocols Implemented* |
+| [#PHP_Wrappers PHP]                                        | XML-RPC, Rest, Soap     |
+| [#Java_Wrappers Java]                                      | XML-RPC, Rest, Soap     |
+| [#ASP_Wrappers ASP]                                        | XML-RPC                 |
+| [https://code.google.com/p/e-goi-wrappers/#C#_Wrappers C#] | XML-RPC, Rest           |
+| [#C++_Wrappers C++]                                        | XML-RPC                 |
+| [#Perl_Wrappers Perl]                                      | XML-RPC, Soap           |
+| [#Python_Wrappers Python]                                  | XML-RPC, Rest           |
 
 == PHP Wrappers ==
 
